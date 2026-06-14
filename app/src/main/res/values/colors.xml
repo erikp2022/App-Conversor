@@ -1,0 +1,28 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="black">#FF000000</color>
+    <color name="white">#FFFFFFFF</color>
+
+    <!-- Paleta Premium - Indigo & Emerald -->
+    <color name="primary">#1A237E</color>
+    <color name="primary_dark">#0D1642</color>
+    <color name="primary_light">#3949AB</color>
+    <color name="primary_lighter">#E8EAF6</color>
+
+    <color name="accent">#00C853</color> <!-- Emerald Green para dinero/éxito -->
+    <color name="accent_light">#B9F6CA</color>
+
+    <color name="background">#F8F9FD</color>
+    <color name="surface">#FFFFFF</color>
+
+    <color name="text_primary">#1C1B1F</color>
+    <color name="text_secondary">#49454F</color>
+    <color name="text_tertiary">#79747E</color>
+
+    <color name="success">#00C853</color>
+    <color name="error">#B00020</color>
+
+    <!-- Gradientes -->
+    <color name="grad_start">#1A237E</color>
+    <color name="grad_end">#3F51B5</color>
+</resources>

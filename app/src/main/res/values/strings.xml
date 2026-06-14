@@ -1,0 +1,23 @@
+<resources>
+    <string name="app_name">Conversor</string>
+    <string name="title_main">Conversor</string>
+    <string name="subtitle_main">Centroamericano</string>
+    <string name="hint_amount">Monto a convertir</string>
+    <string name="label_from">De (Origen)</string>
+    <string name="label_to">A (Destino)</string>
+    <string name="btn_convert">Convertir Ahora</string>
+    <string name="btn_history">Ver Historial de Cambios</string>
+
+    <string name="title_result">¡Conversión Exitosa!</string>
+    <string name="label_converted_amount">Monto convertido</string>
+    <string name="label_original_amount">Monto original</string>
+    <string name="label_applied_rate">Tasa aplicada</string>
+    <string name="btn_back">Volver al Inicio</string>
+
+    <string name="title_history">Historial</string>
+    <string name="desc_date_icon">Icono Fecha</string>
+    <string name="desc_favorite">Favorito</string>
+    <string name="desc_success_icon">Icono de éxito</string>
+    <string name="btn_swap_desc">Intercambiar monedas</string>
+    <string name="error_invalid_amount">Ingrese un monto válido</string>
+</resources>
